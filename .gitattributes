@@ -1,0 +1,4 @@
+# Keep shell scripts LF so they run inside Linux containers and on macOS
+*.sh text eol=lf
+# Let git normalise other text files
+* text=auto
