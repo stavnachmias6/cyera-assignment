@@ -22,9 +22,7 @@ Python packages are listed in `requirements.txt`. Playwright also needs a Chromi
 
 ## 1. Start the system
 
-**Option A: launcher** (if your copy of the app includes one). Double-click `start.bat` (Windows) or `start.command` (macOS). It prints the URL when ready, for example `Ready: http://localhost:3000`.
-
-**Option B: Docker Compose**, from the application folder (the one containing `docker-compose.yml`):
+From the repository root (the folder containing `docker-compose.yml`):
 
 ```bash
 docker compose up -d
@@ -101,7 +99,7 @@ Settings come from environment variables or an optional `.env` file in `automati
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `BASE_URL` | `http://localhost:3000` | Web UI address (use the URL the launcher printed) |
+| `BASE_URL` | `http://localhost:3000` | Web UI address (change it if the app runs on another port) |
 | `DSPM_USERNAME` | `admin` | Login user |
 | `DSPM_PASSWORD` | `Aa123456` | Login password |
 | `DEFAULT_TIMEOUT_MS` | `10000` | Default timeout for actions and assertions |

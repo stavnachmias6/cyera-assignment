@@ -57,12 +57,9 @@ curl http://localhost:3000
 
 If ports 3000 or 8080 are already in use on your machine:
 
-1. Copy the example environment file:
-   ```bash
-   cp .env.example .env
-   ```
+1. Create a `.env` file in the project root (next to `docker-compose.yml`).
 
-2. Edit `.env` and change the ports:
+2. Set the ports in `.env`:
    ```
    WEB_PORT=3001
    API_PORT=8081
@@ -77,6 +74,8 @@ If ports 3000 or 8080 are already in use on your machine:
 4. Access the application on the new ports:
    - Web UI: http://localhost:3001
    - API: http://localhost:8081
+
+5. Point the tests at the new Web UI port: set `BASE_URL=http://localhost:3001` in `automation/.env` (see [`automation/README.md`](automation/README.md#configuration)).
 
 ---
 
